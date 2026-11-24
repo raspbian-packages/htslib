@@ -1,0 +1,11 @@
+no_git_version
+define_PATH_MAX.patch
+fPIC.patch
+testShebang.patch
+fix_float_precision
+fix_sequence_of_linked_libs.patch
+trim-file-prefix.patch
+CVE-2026-116742.patch
+
+# Uncomment in case the missing symbol causes problems in reverse dependencies.
+#reinject-bgzf_idx_amend_last.patch
